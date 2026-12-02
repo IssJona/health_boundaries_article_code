@@ -1,0 +1,15 @@
+# Python 3.10+ install with:  pip install -r scripts/py_analysis/requirements.txt
+numpy
+pandas
+geopandas>=0.14
+pyogrio
+pyarrow
+shapely>=2.0
+pyproj
+rasterio
+scipy
+matplotlib
+python-calamine # fast Excel reader (falls back to openpyxl)
+openpyxl
+py7zr  # only if COS2023 is given as .7z volumes
+multivolumefile # same

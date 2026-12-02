@@ -1,0 +1,8 @@
+dados/*
+!dados/.gitkeep
+resultados/*
+!resultados/.gitkeep
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
